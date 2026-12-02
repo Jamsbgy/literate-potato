@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Google Map</title>
+ 
+    <style>
+         .container {
+            max-width: 400px;
+            margin: auto;
+            background-color:#A3CCDA;
+            padding: 30px;
+            border-radius: 15px;
+
+   
+}
+    .twooutline {
+color: white;
+font-size: 2em;
+font-family:arial;
+font-weight:bold;
+filter: drop-shadow(0px 1px black) drop-shadow(0 -1px black) drop-shadow(1px 0 black) drop-shadow(-1px 0 black) drop-shadow(0px 1px hotpink) drop-shadow(0 -1px hotpink) drop-shadow(1px 0 hotpink) drop-shadow(-1px 0 hotpink);
+}
+    body {
+    font-family:monospace;
+    background-color: #FF95A5;
+}
+h1 {
+    text-align: center;
+    color: #4B352A;
+    margin-top: 50px;
+}
+.menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color:#FFF6DC;
+    padding: 50px;
+    border-radius: 20px;
+}
+.menu a {
+    display: block;
+    background-color: #AEC4D4;
+    color: #FFF6DC;
+    padding: 12px 20px;
+    text-decoration-style: dotted;
+    border-radius: 6px;
+    border: dotted;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+.menu-item {
+position: relative;
+}
+.menu a:hover {
+    background-color:#E9C46A;
+    color: #8B5E3C;
+    transform: translateY(-3px);
+    box-shadow: 0 0 10px #800020 0 0 25px #EBE2CC;
+}
+
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 150px;
+    background-color:#F8E0A4;
+    padding: 8px;
+    border-radius: 8px;
+    z-index: 10;
+}
+.menu-item:hover .submenu {
+    display: block;
+}
+.submenu a {
+    background-color:#800020;
+    margin: 5px 0;
+    border-radius: 5px;
+}
+.submenu a:hover {
+    background-color:#EBE2CC;
+    transform: translateX(5px);
+}
+
+menu {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    background-color: #C9CAAC;
+    padding: 20px;
+    border-radius: 12px;
+    border-style: dotted;
+    border-color: #800020;
+}
+ iframe {
+            border: 5px solid #FFF4E1;
+            border-radius: 15px;
+        }
+ 
+        button {
+            padding: 10px 20px;
+            margin: 5px;
+            background-color:#FFF8B0;
+            color:#287A74;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+ 
+        button:hover {
+            background-color:#FF8C52;
+        }
+
+</style>
+
+<body>
+    <center>
+
+<div class="twooutline">
+School play : Hansel & Gretel
+</div>
+  <nav class="menu">
+
+    <div class="menu-item">
+        <a href="about.html">About</a>
+       
+           
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <a href="t.html">Gallery</a>
+ 
+        </div>
+    </div>
+
+    <div class="menu-item">
+        <a href="Gallery.html">Contact</a>
+
+        </div>
+    </div>
+    </nav>
+   
+  </style>
+<body bgcolor="#A3CCDA">
+            <font color="#513169" face="monospace" >
+<div class="container">
+    <h1>APPLICATION FORM </h1>
+
+
+
+    <label for="fullname">Fullname:</label>
+    <input type="text" id="fullname" placeholder="Enter your name "required>
+    <br></br>
+    <p> Whats your gender </p>
+    <input type="radio" name="Gender" Value+"Female">
+    <label>Female</label>
+    <br></br>
+    <input type="radio" name="Gender" Value+"Male">
+    <label>Male</label>
+    <br></br>
+
+
+<br></br>
+
+
+
+
+<input type="radio" name="grade" value="Grade7">
+<label>Grade 7</label>
+<br></br>
+<input type="radio" name="grade" value="Grade8">
+<label>Grade 8</label>
+<br></br>
+<input type="radio" name="grade" value="Grade9">
+<label>Grade 9</label>
+<br></br>
+<input type="radio" name="grade" value="Grade10">
+<label>Grade 10</label>
+<br></br>
+
+<input type="checkbox" name="interest" value="Cast">
+<label>Cast</label>
+<br></br>
+<input type="checkbox" name="interest" value="Production">
+<label>Production</label>
+<br></br>
+<input type="checkbox" name="interest" value="Marketing">
+<label>Marketing</label>
+<br></br>
+<center>
+    <button type="submit">Register Now </button>
+
+<button type="reset">Clear Form</button>
+
+<div>

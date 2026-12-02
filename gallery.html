@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Image Carousel</title>
+ 
+<style>
+ 
+    body {
+        font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+        text-align: center;
+        background-color:#FFCCE1;
+    }
+ 
+    h1 {
+     border-style: dashed;  
+     border-color: #FFDF82;
+        color:#667BC6;
+    }
+ 
+    img {
+        width: 500px;
+        height: 300px;
+        border: 5px solid #E5CD82;
+        border-radius: 15px;
+ 
+        /* Smooth effect */
+        transition: 0.5s;
+ 
+        /* Default filter */
+        filter: none;
+    }
+ 
+    /* Zoom when hovering */
+    img:hover {
+        transform: scale(1.05);
+    }
+ 
+    button {
+        padding: 10px 20px;
+        margin: 5px;
+        cursor: pointer;
+        background-color:#667BC6;
+        color:#FCF0DA ;
+        border: none;
+        border-radius: 5px;
+    }
+ 
+    button:hover {
+        background-color:#D8A2A2;
+    }
+ 
+</style>
+ 
+</head>
+ 
+<body>
+ 
+<script>
+ 
+document.writeln("<h1>HANSEL & GRETEL</h1>");
+ 
+
+document.writeln("<img id='gallery' src='https://csr.edu.ph/images/IMG_0906.jpg'>");
+ 
+document.writeln("<br><br>");
+ 
+document.writeln("<button onclick=\"document.getElementById('gallery').src='https://csr.edu.ph/images/IMG_0910.jpg'\">IMAGE 1</button>");
+
+document.writeln("<button onclick=\"document.getElementById('gallery').src='https://csr.edu.ph/images/IMG_0894.jpg'\">IMAGE 2</button>");
+ 
+document.writeln("<button onclick=\"document.getElementById('gallery').src='https://csr.edu.ph/images/IMG_0903.jpg'\">IMAGE 3</button>");
+ 
+
+
+</script>
+</body>
+</html>
